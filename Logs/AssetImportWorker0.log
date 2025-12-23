@@ -1,0 +1,673 @@
+Using pre-set license
+Built from '6000.0/staging' branch; Version is '6000.0.37f1 (090b7797214c) revision 592759'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'unknown' Physical Memory: 16293 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.37f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/User/Desktop/Unity Projects/Enis Game/Horror Cleaning
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+58910
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+Successfully changed project path to: C:/Users/User/Desktop/Unity Projects/Enis Game/Horror Cleaning
+C:/Users/User/Desktop/Unity Projects/Enis Game/Horror Cleaning
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [10108]  Target information:
+
+Player connection [10108]  * "[IP] 192.168.1.74 [Port] 0 [Flags] 2 [Guid] 2419442600 [EditorId] 2419442600 [Version] 1048832 [Id] WindowsEditor(7,WINDOWS-N4LB6H6) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10108] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10108] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.56 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.37f1 (090b7797214c)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.37f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/User/Desktop/Unity Projects/Enis Game/Horror Cleaning/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) Arc(TM) A750 Graphics (ID=0x56a1)
+    Vendor:   Intel
+    VRAM:     8096 MB
+    Driver:   32.0.101.6790
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.37f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.37f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.37f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56372
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.37f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.37f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003272 seconds.
+- Loaded All Assemblies, in  0.359 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.327 seconds
+Domain Reload Profiling: 684ms
+	BeginReloadAssembly (130ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (134ms)
+		LoadAssemblies (128ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (131ms)
+			TypeCache.Refresh (130ms)
+				TypeCache.ScanAssembly (117ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (327ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (271ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (28ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (140ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Duplicate assembly 'log4net.dll' with different versions detected, using 'Packages/com.unity.package-validation-suite/Lib/Editor/log4net.dll, AssemblyName=log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a' and ignoring 'Packages/com.unity.collab-proxy/Lib/Editor/log4netPlastic.dll, AssemblyName=log4net, Version=1.2.15.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a'.- Loaded All Assemblies, in  0.949 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.90 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 535ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.771 seconds
+Domain Reload Profiling: 2714ms
+	BeginReloadAssembly (158ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (704ms)
+		LoadAssemblies (454ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (348ms)
+			TypeCache.Refresh (255ms)
+				TypeCache.ScanAssembly (237ms)
+			BuildScriptInfoCaches (68ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (1771ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1615ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (134ms)
+			ProcessInitializeOnLoadAttributes (1202ms)
+			ProcessInitializeOnLoadMethodAttributes (267ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.76 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 250 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10025 unused Assets / (4.8 MB). Loaded Objects now: 10813.
+Memory consumption went from 301.4 MB to 296.7 MB.
+Total: 34.105600 ms (FindLiveObjects: 1.150600 ms CreateObjectMapping: 0.739300 ms MarkObjects: 28.805600 ms  DeleteObjects: 3.408800 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 10898.366055 seconds.
+  path: Assets/Emil
+  artifactKey: Guid(a5014c631091471498ecf70462f0aea9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Emil using Guid(a5014c631091471498ecf70462f0aea9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f096c362e7461a818a6813a7e7cd1c3a') in 0.0087126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 1.88 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10009 unused Assets / (5.8 MB). Loaded Objects now: 10815.
+Memory consumption went from 255.3 MB to 249.5 MB.
+Total: 103.640900 ms (FindLiveObjects: 1.047800 ms CreateObjectMapping: 1.787300 ms MarkObjects: 94.685500 ms  DeleteObjects: 6.118500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 1.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10009 unused Assets / (5.7 MB). Loaded Objects now: 10815.
+Memory consumption went from 255.3 MB to 249.6 MB.
+Total: 40.712700 ms (FindLiveObjects: 1.616400 ms CreateObjectMapping: 1.190600 ms MarkObjects: 33.775800 ms  DeleteObjects: 4.128400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Duplicate assembly 'log4net.dll' with different versions detected, using 'Packages/com.unity.package-validation-suite/Lib/Editor/log4net.dll, AssemblyName=log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a' and ignoring 'Packages/com.unity.collab-proxy/Lib/Editor/log4netPlastic.dll, AssemblyName=log4net, Version=1.2.15.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a'.- Loaded All Assemblies, in  0.915 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.74 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 519ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.701 seconds
+Domain Reload Profiling: 2615ms
+	BeginReloadAssembly (252ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (9ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (103ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (588ms)
+		LoadAssemblies (433ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (247ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (210ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (1702ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1491ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (131ms)
+			ProcessInitializeOnLoadAttributes (1103ms)
+			ProcessInitializeOnLoadMethodAttributes (244ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 1.82 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10027 unused Assets / (5.5 MB). Loaded Objects now: 10830.
+Memory consumption went from 288.2 MB to 282.7 MB.
+Total: 26.668900 ms (FindLiveObjects: 0.971300 ms CreateObjectMapping: 0.532500 ms MarkObjects: 21.974600 ms  DeleteObjects: 3.189000 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (7.1 MB). Loaded Objects now: 10830.
+Memory consumption went from 282.7 MB to 275.6 MB.
+Total: 23.930800 ms (FindLiveObjects: 0.678400 ms CreateObjectMapping: 0.228000 ms MarkObjects: 21.031500 ms  DeleteObjects: 1.991400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 1.89 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10009 unused Assets / (5.3 MB). Loaded Objects now: 10830.
+Memory consumption went from 277.4 MB to 272.1 MB.
+Total: 80.082900 ms (FindLiveObjects: 1.016100 ms CreateObjectMapping: 0.613300 ms MarkObjects: 73.620700 ms  DeleteObjects: 4.831400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 1.98 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10009 unused Assets / (4.9 MB). Loaded Objects now: 10830.
+Memory consumption went from 274.8 MB to 269.8 MB.
+Total: 32.834200 ms (FindLiveObjects: 1.642300 ms CreateObjectMapping: 1.392400 ms MarkObjects: 26.555300 ms  DeleteObjects: 3.243100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Duplicate assembly 'log4net.dll' with different versions detected, using 'Packages/com.unity.package-validation-suite/Lib/Editor/log4net.dll, AssemblyName=log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a' and ignoring 'Packages/com.unity.collab-proxy/Lib/Editor/log4netPlastic.dll, AssemblyName=log4net, Version=1.2.15.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a'.- Loaded All Assemblies, in  0.879 seconds
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 2.33 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 522ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.709 seconds
+Domain Reload Profiling: 2589ms
+	BeginReloadAssembly (240ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (95ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (567ms)
+		LoadAssemblies (408ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (246ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (209ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (1709ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1519ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (130ms)
+			ProcessInitializeOnLoadAttributes (1142ms)
+			ProcessInitializeOnLoadMethodAttributes (235ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 1.63 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10026 unused Assets / (5.6 MB). Loaded Objects now: 10833.
+Memory consumption went from 286.4 MB to 280.9 MB.
+Total: 28.170900 ms (FindLiveObjects: 0.973600 ms CreateObjectMapping: 0.506500 ms MarkObjects: 23.300400 ms  DeleteObjects: 3.389500 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (7.0 MB). Loaded Objects now: 10833.
+Memory consumption went from 280.8 MB to 273.9 MB.
+Total: 24.489100 ms (FindLiveObjects: 0.799900 ms CreateObjectMapping: 0.247300 ms MarkObjects: 21.750800 ms  DeleteObjects: 1.690200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 1.84 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10009 unused Assets / (5.0 MB). Loaded Objects now: 10833.
+Memory consumption went from 277.0 MB to 272.0 MB.
+Total: 26.149800 ms (FindLiveObjects: 1.063100 ms CreateObjectMapping: 0.575600 ms MarkObjects: 21.692400 ms  DeleteObjects: 2.817500 ms)
+
+Prepare: number of updated asset objects reloaded= 7
+========================================================================
+Received Prepare
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Tools Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Fungus/Fungus.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Tools Assets/Fungus/Fungus.asmdef)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Tools Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Fungus/Fungus.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Tools Assets/Fungus/Fungus.asmdef)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Duplicate assembly 'log4net.dll' with different versions detected, using 'Packages/com.unity.package-validation-suite/Lib/Editor/log4net.dll, AssemblyName=log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a' and ignoring 'Packages/com.unity.collab-proxy/Lib/Editor/log4netPlastic.dll, AssemblyName=log4net, Version=1.2.15.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a'.- Loaded All Assemblies, in  0.938 seconds
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Tools Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Fungus/Fungus.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Tools Assets/Fungus/Fungus.asmdef)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.84 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Tools Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Fungus/Fungus.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Tools Assets/Fungus/Fungus.asmdef)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 743ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.297 seconds
+Domain Reload Profiling: 3236ms
+	BeginReloadAssembly (241ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (103ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (603ms)
+		LoadAssemblies (416ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (273ms)
+			TypeCache.Refresh (18ms)
+				TypeCache.ScanAssembly (7ms)
+			BuildScriptInfoCaches (221ms)
+			ResolveRequiredComponents (30ms)
+	FinalizeReload (2298ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2061ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (210ms)
+			ProcessInitializeOnLoadAttributes (1531ms)
+			ProcessInitializeOnLoadMethodAttributes (306ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 2.24 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10026 unused Assets / (5.3 MB). Loaded Objects now: 10836.
+Memory consumption went from 286.6 MB to 281.2 MB.
+Total: 33.401300 ms (FindLiveObjects: 1.204000 ms CreateObjectMapping: 1.142400 ms MarkObjects: 26.761300 ms  DeleteObjects: 4.292500 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (7.2 MB). Loaded Objects now: 10836.
+Memory consumption went from 281.2 MB to 274.0 MB.
+Total: 33.451300 ms (FindLiveObjects: 1.491600 ms CreateObjectMapping: 0.441000 ms MarkObjects: 29.432700 ms  DeleteObjects: 2.084500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 127.199981 seconds.
+  path: Assets/Reversed Interactive/The Portal Collection/Materials/Glass.mat
+  artifactKey: Guid(03d5aa9eb03df924bb8a29c726d46f33) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Reversed Interactive/The Portal Collection/Materials/Glass.mat using Guid(03d5aa9eb03df924bb8a29c726d46f33) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2885dee02d9a461eff458414f3c2b60a') in 0.4920759 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Reversed Interactive/The Portal Collection/Materials/PortalThree_Albedo.mat
+  artifactKey: Guid(35318d5501954074dbfe0121c7254570) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Reversed Interactive/The Portal Collection/Materials/PortalThree_Albedo.mat using Guid(35318d5501954074dbfe0121c7254570) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bdbae8830f305cf1b05dad0c66f76f64') in 0.0578274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Reversed Interactive/The Portal Collection/Materials/PortalRed.mat
+  artifactKey: Guid(4cb0398b1e49e40488450c65b4899562) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Reversed Interactive/The Portal Collection/Materials/PortalRed.mat using Guid(4cb0398b1e49e40488450c65b4899562) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '68926aa1edbf8ead77e26bc3c14bb4ec') in 0.0453404 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Reversed Interactive/The Portal Collection/Materials/PortalSeven_Albedo.mat
+  artifactKey: Guid(9a2d3134f98c89149b0f7f4822e7a8ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Reversed Interactive/The Portal Collection/Materials/PortalSeven_Albedo.mat using Guid(9a2d3134f98c89149b0f7f4822e7a8ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ec476984bd73e14aa88e19e649ef1338') in 0.1454396 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Reversed Interactive/The Portal Collection/Materials/PortalYellow.mat
+  artifactKey: Guid(87a92035938dfab4fbc82da4d2c87e62) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Reversed Interactive/The Portal Collection/Materials/PortalYellow.mat using Guid(87a92035938dfab4fbc82da4d2c87e62) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5cfd40d7f0271614985d5427db545997') in 0.0369711 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Reversed Interactive/The Portal Collection/Materials/PortalViolet.mat
+  artifactKey: Guid(555e9c432feb31a4d8f69bc071838b11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Reversed Interactive/The Portal Collection/Materials/PortalViolet.mat using Guid(555e9c432feb31a4d8f69bc071838b11) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4eb30407ce5451a13b83c237330094b0') in 0.0224583 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Reversed Interactive/The Portal Collection/Materials/PortalSix_2_Albedo.mat
+  artifactKey: Guid(f0d8d8a61229b794ea2429896978a02b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Reversed Interactive/The Portal Collection/Materials/PortalSix_2_Albedo.mat using Guid(f0d8d8a61229b794ea2429896978a02b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '13265fce536d649b6d9619bd3e41d5eb') in 0.0495589 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Prepare
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 2.66 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10009 unused Assets / (5.0 MB). Loaded Objects now: 11021.
+Memory consumption went from 282.7 MB to 277.8 MB.
+Total: 38.029000 ms (FindLiveObjects: 1.142700 ms CreateObjectMapping: 0.774900 ms MarkObjects: 32.587200 ms  DeleteObjects: 3.523200 ms)
+
+Prepare: number of updated asset objects reloaded= 2
+========================================================================
+Received Prepare
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Tools Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Fungus/Fungus.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Tools Assets/Fungus/Fungus.asmdef)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Tools Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Fungus/Fungus.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Tools Assets/Fungus/Fungus.asmdef)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Duplicate assembly 'log4net.dll' with different versions detected, using 'Packages/com.unity.package-validation-suite/Lib/Editor/log4net.dll, AssemblyName=log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a' and ignoring 'Packages/com.unity.collab-proxy/Lib/Editor/log4netPlastic.dll, AssemblyName=log4net, Version=1.2.15.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a'.- Loaded All Assemblies, in  0.931 seconds
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Tools Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Fungus/Fungus.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Tools Assets/Fungus/Fungus.asmdef)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 1.78 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.UsfxrEditor' already exists (Assets/Fungus/Thirdparty/Usfxr/Editor/Fungus.UsfxrEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaJSONCheckerEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Thirdparty/JSON/Editor/Fungus.FungusLuaJSONCheckerEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'FungusEditor' already exists (Assets/Tools Assets/Fungus/Scripts/Editor/FungusEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.LineEndingsEditor' already exists (Assets/Fungus/Thirdparty/LineEndings/Editor/Fungus.LineEndingsEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus.FungusLuaEditor' already exists (Assets/Tools Assets/Fungus/Thirdparty/FungusLua/Scripts/Editor/Fungus.FungusLuaEditor.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Fungus/Fungus.asmdef)
+Assembly with name 'Fungus' already exists (Assets/Tools Assets/Fungus/Fungus.asmdef)
+Assembly reference Packages/com.unity.entities/Unity.Scenes.Editor/Internals/Properties/Unity.Properties.Internals.asmref has no target assembly definition
+TypeManager.Initialize took: 511ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.702 seconds
+Domain Reload Profiling: 2633ms
+	BeginReloadAssembly (267ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (20ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (113ms)
+	RebuildCommonClasses (34ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (587ms)
+		LoadAssemblies (422ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (255ms)
+			TypeCache.Refresh (13ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (217ms)
+			ResolveRequiredComponents (21ms)
+	FinalizeReload (1702ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1501ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (137ms)
+			ProcessInitializeOnLoadAttributes (1116ms)
+			ProcessInitializeOnLoadMethodAttributes (236ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Shader 'MoreMountains/MMRipple': fallback shader 'Particle/AlphaBlended' not found
+Shader 'Custom/Portal_URP': fallback shader 'Universal Forward' not found
+Refreshing native plugins compatible for Editor in 1.82 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 14 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 10046 unused Assets / (5.7 MB). Loaded Objects now: 10880.
+Memory consumption went from 295.8 MB to 290.1 MB.
+Total: 27.342700 ms (FindLiveObjects: 1.047200 ms CreateObjectMapping: 0.760600 ms MarkObjects: 21.743800 ms  DeleteObjects: 3.790000 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (6.9 MB). Loaded Objects now: 10880.
+Memory consumption went from 290.1 MB to 283.2 MB.
+Total: 23.081100 ms (FindLiveObjects: 0.590200 ms CreateObjectMapping: 0.242000 ms MarkObjects: 20.533900 ms  DeleteObjects: 1.714200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
